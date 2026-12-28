@@ -1,22 +1,25 @@
-# DV Prep Hub
+# DV Prep Hub — Complete package
 
-A static, mobile-friendly Design Verification interview preparation app.
+## Included
+- 13 subject learning tracks with an eight-part learning path
+- 2,100+ question prompts, searchable by subject, difficulty and company-style track
+- Daily challenge, coding mastery, mock interview, revision and progress tracking
+- Browser heuristic code checks and an AI review prompt
+- JSON progress backup and restore
+- Responsive layout and basic PWA support
 
-## Run locally
-Open `index.html` in a modern browser. For full install/offline support, publish the folder using GitHub Pages (HTTPS).
-
-## Features
-- 13 learning modules
-- Interview practice questions with expandable answers
-- Coding Mastery prompts and AI review prompt generation
-- Company preparation tracks
-- Browser-local notes and progress
-- JSON backup export/import
-- PWA manifest and service worker
+## Question provenance
+Questions are labelled as original practice or original company-style practice. Company-style prompts are not represented as verified questions asked by those companies. This package does not claim that all questions are extracted from public specifications or candidate reports.
 
 ## Important limitations
-- This static app does not compile or simulate SystemVerilog/UVM.
-- Use EDA Playground or a local simulator for actual compile and simulation.
-- AI review prompts are generated for you to paste into ChatGPT; no API key is embedded.
-- Company question collections are practice-oriented and are not claimed to be official or verified interview questions.
-- Browser data is stored per browser/device/origin. Export a JSON backup before changing devices or browsers.
+The code checker is a lightweight static heuristic, not a SystemVerilog compiler, simulator, formal tool or semantic verifier. Use an actual HDL simulator for compilation and simulation. The AI review area provides a prompt to use with an AI assistant; no API key or AI backend is embedded.
+
+## Publish on GitHub Pages
+1. Extract the ZIP on your computer.
+2. Open your existing `DV-Prep-Hub` repository.
+3. Replace the website files in the repository root with the files from this folder.
+4. Commit the changes to the `main` branch.
+5. Keep GitHub Pages set to `main` and `/(root)`.
+6. Open your existing GitHub Pages URL and refresh. If the old version remains, hard-refresh or wait for Pages deployment.
+
+Before replacing an existing version, export your progress JSON from the old site if it contains data you want to keep. After publishing, import that JSON into the new site.
