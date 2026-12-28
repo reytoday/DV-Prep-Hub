@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#101827">
+  <title>DV Prep Hub</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div><div class="eyebrow">DESIGN VERIFICATION INTERVIEW PREP</div><h1>DV Prep Hub</h1></div>
+    <div class="top-actions"><button id="exportBtn" class="secondary">Export backup</button><label class="secondary file-label">Import backup<input id="importFile" type="file" accept="application/json"></label></div>
+  </header>
+  <main id="main">
+    <section class="hero">
+      <div><p class="eyebrow">YOUR DAILY PRACTICE SPACE</p><h2>Build concepts. Strengthen coding.<br><span>Get interview-ready.</span></h2><p class="muted">A focused workspace for SystemVerilog, UVM, memory protocols and real-world DV problem solving.</p></div>
+      <div class="hero-stat"><strong id="doneCount">0</strong><span>lessons marked complete</span></div>
+    </section>
+    <nav class="tabs">
+      <button class="tab active" data-view="home">Dashboard</button>
+      <button class="tab" data-view="learn">Deep Learning</button>
+      <button class="tab" data-view="practice">Practice</button>
+      <button class="tab" data-view="coding">Coding Mastery</button>
+      <button class="tab" data-view="companies">Companies</button>
+    </nav>
+    <section id="content"></section>
+  </main>
+  <footer>DV Prep Hub · Your progress is stored in this browser. Export a backup regularly.</footer>
+  <script src="app.js"></script>
+</body>
+</html>
